@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordre de Mission - Dernière Quête du Célibataire</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=MedievalSharp:wght@400;700&display=swap');
+
+        body {
+            font-family: 'MedievalSharp', cursive;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a2e;
+            color: #e0d8b0;
+            background-image: url('https://i.postimg.cc/G3PnTbzn/Fond.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        .parchemin {
+            width: 90%;
+            max-width: 700px;
+            margin: 20px auto;
+            background: rgba(230, 220, 180, 0.85);
+            padding: 30px;
+            border: 3px solid #5d4037;
+            border-radius: 5px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+            position: relative;
+            overflow: hidden;
+        }
+        .parchemin::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://i.imgur.com/JzZ9Z9T.png') repeat;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #5d4037;
+            padding-bottom: 10px;
+        }
+        h1, h2 {
+            text-align: center;
+            margin: 0 0 10px 0;
+        }
+        h1 {
+            color: #8b4513;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        h2 {
+            color: #5d4037;
+            border-bottom: 1px dashed #5d4037;
+            padding-bottom: 5px;
+        }
+        .contenu {
+            background: rgba(245, 245, 220, 0.7);
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            border: 1px solid #5d4037;
+            text-align: center;
+        }
+        .contenu p {
+            color: #333333;
+            margin: 5px 0;
+        }
+        /* Style pour les images de section */
+        .section-image {
+            width: 100%;
+            max-width: 200px;
+            margin: 0 auto 10px;
+            display: block;
+        }
+        /* Style pour les sections en colonnes (objectifs + image) */
+        .container-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 15px 0;
+        }
+        .texte {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(245, 245, 220, 0.7);
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #5d4037;
+        }
+        .image {
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+            background: rgba(245, 245, 220, 0.7);
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #5d4037;
+        }
+        .image img {
+            max-width: 100%;
+            border: 2px solid #5d4037;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+        /* Style pour les liens de carte */
+        .map-link {
+            display: inline-block;
+            margin: 5px;
+            padding: 5px 10px;
+            background: #8b4513;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-family: 'MedievalSharp', cursive;
+            font-size: 0.9em;
+        }
+        .map-link:hover {
+            background: #a0522d;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-style: italic;
+            color: #b8860b;
+        }
+        #participants {
+            margin-top: 10px;
+            background: rgba(255, 255, 255, 0.5);
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        #liste-participants {
+            list-style-type: none;
+            padding: 0;
+            display: inline-block;
+        }
+        #liste-participants li {
+            padding: 5px;
+            background: rgba(230, 220, 180, 0.3);
+            margin: 5px 0;
+            border-radius: 3px;
+            display: flex;
+            justify-content: space-between;
+            color: #333333;
+            min-width: 250px;
+        }
+        .classe {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 10px;
+            font-size: 0.8em;
+            color: white;
+            text-align: center;
+            min-width: 60px;
+        }
+        .iop { background: #ff6b6b; }
+        .cra { background: #4dabff; }
+        .sacrieur { background: #ffa33c; }
+        .sadida { background: #8b5cf6; }
+        .panda { background: #10b981; }
+        .xelor { background: #8b4513; }
+        .eni { background: #ffd700; }
+    </style>
+</head>
+<body>
+    <div class="parchemin">
+        <header>
+            <h1>📜 ORDRE DE MISSION : DERNIÈRE QUÊTE DU CÉLIBATAIRE</h1>
+            <p><em>Une aventure mémorable attend le futur marié et ses compagnons !</em></p>
+        </header>
+
+        <div class="contenu">
+            <h2>🗺️ Description de la quête</h2>
+            <p>À l’attention du seigneur Gabriel, sacrieur de naissance,<br>
+            Par ordre de la Guilde des Mariés (et des Cra en goguette), tu es convoqué pour ta dernière aventure en tant que célibataire !</p>
+        </div>
+
+        <div class="image-quete">
+            <img src="https://i.postimg.cc/7G8ZjZWg/Dofus-ocre.jpg" alt="Image principale de la quête">
+        </div>
+
+        <!-- Section Objectifs + Image en colonnes -->
+        <div class="container-flex">
+            <div class="texte">
+                <h2>⚔️ Objectifs</h2>
+                <ul>
+                    <li>🔹 Passer un bon moment avec de vaillants aventuriers</li>
+                    <li>🔹 Boire diverses potions et mixtures</li>
+                    <li>🔹 Braver le danger grâce à des personnages très hauts lvl</li>
+                </ul>
+            </div>
+            <div class="image">
+                <img src="https://i.postimg.cc/Pps505RY/Biere.jpg" alt="Image des objectifs">
+            </div>
+        </div>
+
+        <!-- Section Lieu et heure de rencontre -->
+        <div class="contenu">
+            <img src="https://i.postimg.cc/sXZ0r4HV/zaap.jpg" alt="Zaap Dofus" class="section-image">
+            <h2>Lieu et heure de rencontre</h2>
+            <p>Jeudi 23 Avril 2026</p>
+            <p>Coordonnées du Zaap : 45.760547, 4.861118</p>
+            <div>
+                <a href="https://www.google.com/maps?q=45.760547,4.861118" class="map-link" target="_blank">Ouvrir dans Google Maps</a>
+                <a href="https://www.openstreetmap.org/?mlat=45.760547&mlon=4.861118#map=15/45.760547/4.861118" class="map-link" target="_blank">OpenStreetMap</a>
+            </div>
+        </div>
+
+        <div class="contenu">
+            <h2>👥 Liste des Participants</h2>
+            <div id="participants">
+                <p>Les héros suivants se sont déjà inscrits :</p>
+                <ul id="liste-participants">
+                    <li>
+                        <span>Gabriel</span>
+                        <span class="classe sacrieur">Sacrieur</span>
+                    </li>
+                    <li>
+                        <span>Meurig</span>
+                        <span class="classe xelor">Xelor</span>
+                    </li>
+                    <li>
+                        <span>Nicolas</span>
+                        <span class="classe panda">Pandawa</span>
+                    </li>
+                    <li>
+                        <span>Simon</span>
+                        <span class="classe eni">Eni</span>
+                    </li>
+                    <li>
+                        <span>Timothée</span>
+                        <span class="classe sadida">Sadida</span>
+                    </li>
+                </ul>
+                <p><strong>Veux-tu rajouter des participants ?</strong> Préviens Meurig le Xel ou Nicolas le Panda!</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>🏰 Par Ogrest, que cette dernière quête soit mémorable !</p>
+    </footer>
+</body>
+</html>
